@@ -16,7 +16,7 @@
 |queued_by|VARCHAR(64)|NOT NULL||
 |dug_at|DATETIME|NOT NULL|O|
 |character_id|INT|NOT NULL|O|
-|character_data_hash|CHAR(32)|O|
+|character_data_hash|CHAR(32)||O|
 
 ## characters
 
