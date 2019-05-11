@@ -2,7 +2,7 @@
 
 - should save to Document-oriented DB
 
-## dug_character_jsons
+## lodestone_characters
 
 - object for detect character activities
   - with no activity, json hash value should be same value
