@@ -24,7 +24,18 @@
 |Name|Type|Attributes|Index|
 |---|---|---|---|
 |id|INT|PK|O|
-|dc_id|
-|world_id|int|
-|first_name|string|
-|last_name|string|
+|dc_id|INT|NOT NULL|O|
+|world_id|INT|NOT NULL|O|
+|first_name|VARCHAR(15)|NOT NULL|O|
+|last_name|VARCHAR(15)|NOT NULL|O|
+
+## character_achivement_histories
+
+|Name|Type|Attributes|Index|
+|---|---|---|---|
+|id|INT|PK AI|O|
+|character_id|INT|FK(characters.id)|O|
+|date|DATE|NOT NULL|O|
+|achivement_id|INT|FK(achivements.id)|O|
+
+
