@@ -23,6 +23,7 @@
 ### profile
 
 |Name|Type|
+|---|---|
 |title_id|int|
 |race_id|int|
 |clan_id|int|
