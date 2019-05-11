@@ -28,6 +28,7 @@
 |world_id|INT|NOT NULL|O|
 |first_name|VARCHAR(15)|NOT NULL|O|
 |last_name|VARCHAR(15)|NOT NULL|O|
+|achivement_point|INT||O|
 
 ## character_achivement_histories
 
