@@ -39,9 +39,13 @@
 |world_id|INT|NOT NULL||
 |first_name|VARCHAR(15)|NOT NULL||
 |last_name|VARCHAR(15)|NOT NULL||
-|character_race_id|TINYINT|NOT NULL||
-|character_tribe_id|TINYINT|NOT NULL||
-|character_gender_id|TINYINT|NOT NULL||
+|race_id|TINYINT|NOT NULL||
+|clan_id|TINYINT|NOT NULL||
+|gender_id|TINYINT|NOT NULL||
+|birthday_month|TINYINT|NOT NULL||
+|birthday_day|TINYINT|NOT NULL||
+|patron_deity_id|TINYINT|NOT NULL||
+|city_state_id|TINYINT|NOT NULL||
 
 # Masters
 
@@ -57,7 +61,7 @@
 |6|アウラ|||
 |7|ヴィエラ|||
 
-## character_tribes
+## character_clans
 
 |Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
 |---|---|---|---|---|
@@ -82,6 +86,14 @@
 |---|---|---|---|---|
 |1|♂||||
 |2|♀||||
+
+## character_city_states
+
+|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
+|---|---|---|---|---|
+|1|リムサ・ロミンサ||||
+|2|グリダニア||||
+|3|ウルダハ||||
 
 # Others
 
