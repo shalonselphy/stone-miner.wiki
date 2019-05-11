@@ -1,3 +1,15 @@
+# Design
+
+## Flows
+
+- [[Function Flows]]
+
+## Models
+
+- [[Tables]]
+- [[Collections]]
+- [[Masters]]
+
 # Function Flows
 
 ## Dig new characters
@@ -219,7 +231,3 @@
 |classjob_min_level|SMALLINT|NOT NULL||
 |classjob_btn_level|SMALLINT|NOT NULL||
 |classjob_fsh_level|SMALLINT|NOT NULL||
-
-# Others
-
-- Considering massive dug results data log should be Document-oriented DB not RDBMS...
