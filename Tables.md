@@ -35,7 +35,17 @@
 |---|---|---|---|
 |id|INT|PK AI|O|
 |character_id|INT|FK(characters.id)|O|
+|taken_at|DATE|NOT NULL|O|
+|achivement_id|INT|FK(achivements.id)|O|
+
+## daily_achivement_totals
+
+|Name|Type|Attributes|Index|
+|---|---|---|---|
+|id|INT|PK AI|O|
 |date|DATE|NOT NULL|O|
 |achivement_id|INT|FK(achivements.id)|O|
+|taker_count|INT|NOT NULL|O|
+|character_count|INT|NOT NULL|O|
 
 
