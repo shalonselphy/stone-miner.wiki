@@ -16,7 +16,7 @@
 
 1. dig character details and save results to `dug_character_logs` and `dug_character_jsons`
 1. upsert `characters` if need
-1. dig character achivements and save results to `character_achivements` if need
+1. dig character achivements and save results to `character_achivement_histories` if need
 
 ## Dig high priority characters
 
@@ -31,3 +31,7 @@
 ## Manually reserved dig character
 
 1. Queue `stone-miner-dig-highest-priority-character-queue` triggers `DigHighestPriorityCharacterFunction` that inserts `dug_character_logs` and `dug_character_jsons` and upsert `characters`
+
+## Total daily achivement takens
+
+1. Schedule `TotalDailyStatsFunction` that total daily stats and inserts `daily_achivement_totals `
