@@ -220,54 +220,6 @@
 |classjob_btn_level|SMALLINT|NOT NULL||
 |classjob_fsh_level|SMALLINT|NOT NULL||
 
-# Masters
-
-## character_races
-
-|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
-|---|---|---|---|---|
-|1|ヒューラン||||
-|2|エレゼン||||
-|3|ララフェル|||
-|4|ミコッテ|||
-|5|ルガディン|||
-|6|アウラ|||
-|7|ヴィエラ|||
-
-## character_clans
-
-|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
-|---|---|---|---|---|
-|1|ミッドランダー||||
-|2|ハイランダー||||
-|3|フォレスター||||
-|4|シェーダー||||
-|5|プレーンフォーク||||
-|6|デューンフォーク||||
-|7|サンシーカー||||
-|8|ムーンキーパー||||
-|9|ゼーヴォルフ||||
-|10|ローエンガルデ||||
-|11|アウラ・レン||||
-|12|アウラ・ゼラ||||
-|13|ラヴァ・ヴィエラ||||
-|14|ヴィナ・ヴィエラ||||
-
-## character_genders
-
-|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
-|---|---|---|---|---|
-|1|♂||||
-|2|♀||||
-
-## character_city_states
-
-|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
-|---|---|---|---|---|
-|1|リムサ・ロミンサ||||
-|2|グリダニア||||
-|3|ウルダハ||||
-
 # Others
 
 - Considering massive dug results data log should be Document-oriented DB not RDBMS...
