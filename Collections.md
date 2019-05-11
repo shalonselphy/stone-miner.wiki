@@ -1,11 +1,6 @@
 # Collections
 
-- should save to Document-oriented DB
-
-## lodestone_characters
-
-- object for detect character activities
-  - ~with no activity, json hash value should be same value~ => this responsibility moved to logs and function
+## normalized_characters
 
 |Name|Type|
 |---|---|
