@@ -26,7 +26,7 @@
 |Name|Type|Attributes|Index|
 |---|---|---|---|
 |id|BIGINT|PK|O|
-|queue_priority|INT|NOT NULL||
+|queue_priority|TINYINT|NOT NULL||
 |queued_by|VARCHAR(64)|NOT NULL||
 |dug_at|DATETIME|NOT NULL|O|
 |character_id|INT|NOT NULL|O|
@@ -39,7 +39,47 @@
 |world_id|INT|NOT NULL||
 |first_name|VARCHAR(15)|NOT NULL||
 |last_name|VARCHAR(15)|NOT NULL||
+|character_race_id|TINYINT|NOT NULL||
+|character_tribe_id|TINYINT|NOT NULL||
+|character_gender_id|TINYINT|NOT NULL||
 
+# Masters
+
+## character_races
+
+|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
+|---|---|---|---|---|
+|1|ヒューラン||||
+|2|エレゼン||||
+|3|ララフェル|||
+|4|ミコッテ|||
+|5|ルガディン|||
+|6|アウラ|||
+|7|ヴィエラ|||
+
+## character_tribes
+
+|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
+|---|---|---|---|---|
+|1|ミッドランダー||||
+|2|ハイランダー||||
+|3|フォレスター||||
+|4|シェーダー||||
+|5|プレーンフォーク||||
+|6|デューンフォーク||||
+|7|サンシーカー||||
+|8|ムーンキーパー||||
+|9|ゼーヴォルフ||||
+|10|ローエンガルデ||||
+|11|アウラ・レン||||
+|12|アウラ・ゼラ||||
+
+## character_genders
+
+|Value|Desc(ja)|Desc(en)|Desc(de)|Desc(fr)|
+|---|---|---|---|---|
+|1|♂||||
+|2|♀||||
 
 # Others
 
