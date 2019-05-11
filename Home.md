@@ -6,5 +6,4 @@
 
 - [[Queues]]
 - [[Tables]]
-- [[Collections]]
 - [[Masters]]
