@@ -46,6 +46,10 @@
 |birthday_day|TINYINT|NOT NULL||
 |patron_deity_id|TINYINT|NOT NULL||
 |city_state_id|TINYINT|NOT NULL||
+|grand_company_id|TINYINT|||
+|grand_company_rank_id|TINYINT|||
+|free_company_id|VARCHAR(20)|||
+|selfintroduction|VARCHAR(64)|||
 |current_classjob_id|TINYINT|NOT NULL||
 |current_classjob_level|TINYINT|NOT NULL||
 |arms_item_hash|CHAR(11)|NOT NULL||
@@ -89,6 +93,7 @@
 |classjob_min_level|SMALLINT|NOT NULL||
 |classjob_btn_level|SMALLINT|NOT NULL||
 |classjob_fsh_level|SMALLINT|NOT NULL||
+
 
 # Masters
 
