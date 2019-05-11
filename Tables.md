@@ -7,7 +7,7 @@
 |id|INT|PK AI|O|
 |value|BIGINT|NOT NULL||
 
-## dug_character_logs
+## character_dig_logs
 
 |Name|Type|Attributes|Index|
 |---|---|---|---|
