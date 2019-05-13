@@ -7,3 +7,7 @@
 - [[Queues]]
 - [[Tables]]
 - [[Masters]]
+
+# Log
+
+- [[Max Characters]]
