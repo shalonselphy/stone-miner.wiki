@@ -7,6 +7,8 @@
 |id|INT|PK AI|O|
 |value|BIGINT|NOT NULL||
 
+- `sequelize model:create --underscored --name character_counts --attributes "value:bigint"`
+
 ## character_dig_logs
 
 |Name|Type|Attributes|Index|
